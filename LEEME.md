@@ -1,5 +1,7 @@
 # El método de costuras · Notas I–X
 
+[![Verificación de Lean](https://github.com/AlfonsoLarsen/Lean-Check/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/AlfonsoLarsen/Lean-Check/actions/workflows/verify.yml)
+
 **Alfonso Diego Larsen** · [Índice de las demostraciones](README.md#proof-index) · [Procedencia y DOI](SOURCES.md)
 
 Cada nota tiene su propio proyecto de Lean 4, con las versiones de Lean y Mathlib fijadas. Podés descargar el ZIP de GitHub y descomprimirlo o clonar el repositorio con Git.
@@ -21,4 +23,4 @@ Cada proyecto conserva sus dependencias en su propia carpeta `.lake`. Si tenés 
 
 Leé las hipótesis de la declaración enlazada en el índice y las dependencias que comunica `#print axioms`. Cada proyecto conserva sus propios controles. Algunos incluyen una segunda verificación con `leanchecker`. Los ejemplos numéricos son auxiliares. Los registros incluidos sirven para comparar con tu ejecución.
 
-La nota IX distingue el criterio condicional de paridad del teorema de independencia de las filas. Las investigaciones en papel sobre la constante de Euler quedan fuera del repositorio. Al armar esta colección se verificó la integridad de las fuentes. No se ejecutó una recompilación conjunta desde cero.
+Las investigaciones en papel sobre la constante de Euler quedan fuera del repositorio. Al armar esta colección se verificó la integridad de las fuentes. No se ejecutó una recompilación conjunta desde cero.
