@@ -1,0 +1,7 @@
+RowAI.rows_PQ {u : ℕ → ℕ} (P Q : ℕ) (hq : 2 ≤ Q) (hpq : Q < P) (hcop : P.Coprime Q) {z : ℂ} (hz : IsAlgebraic ℚ z)
+  (hz0 : z ≠ 0) (hz1 : ‖z‖ < 1) (hu : StrictMono u) (hp : ∀ (k : ℕ), 2 ≤ u k)
+  (hl : Filter.Tendsto (fun k => ↑(u (k + 1)) / ↑(u k)) Filter.atTop (nhds (↑P / ↑Q))) :
+  AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => RowAI.rowValue z u (i + 1)
+RowAI.fibonacci_rows_PQ {u : ℕ → ℕ} (P Q : ℕ) (hq : 2 ≤ Q) (hpq : Q < P) (hcop : P.Coprime Q) (hu : StrictMono u)
+  (hp : ∀ (k : ℕ), 2 ≤ u k) (hl : Filter.Tendsto (fun k => ↑(u (k + 1)) / ↑(u k)) Filter.atTop (nhds (↑P / ↑Q))) :
+  AlgebraicIndependent ↥(algebraicClosure ℚ ℂ) fun i => RowAI.fibRow u (i + 1)

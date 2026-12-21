@@ -1,0 +1,14 @@
+Kepler.Lambert.series_summable {B : ℕ} (hB : 2 ≤ B) {u : ℕ → ℕ} (hu : StrictMono u) (hp : ∀ (i : ℕ), 0 < u i) :
+  Summable fun k => 1 / (↑B ^ u k - 1)
+'Kepler.Lambert.series_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kepler.Lambert.ventanas_moviles {B : ℕ} (hB : 2 ≤ B) : Kepler.Lambert.VentanasMoviles B
+'Kepler.Lambert.ventanas_moviles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kepler.Lambert.lambert_rational_limit {B : ℕ} (hB : 2 ≤ B) (u : ℕ → ℕ) (hmono : StrictMono u) (hu : ∀ (i : ℕ), 0 < u i)
+  (a b : ℕ) (hab : b < a) (hb : 2 ≤ b) (hcop : a.Coprime b)
+  (hlim : Filter.Tendsto (fun k => ↑(u (k + 1)) / ↑(u k)) Filter.atTop (nhds (↑a / ↑b))) :
+  Transcendental ℚ (∑' (k : ℕ), 1 / (↑B ^ u k - 1))
+'Kepler.Lambert.lambert_rational_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+lambert_noninteger_ratio (B : ℕ) (hB : 2 ≤ B) (u : ℕ → ℕ) (hmono : StrictMono u) (hu : ∀ (i : ℕ), 0 < u i) (r : ℚ)
+  (hr : 1 < r) (hn : ¬∃ z, ↑z = r) (hlim : Filter.Tendsto (fun k => ↑(u (k + 1)) / ↑(u k)) Filter.atTop (nhds ↑r)) :
+  Transcendental ℚ (∑' (k : ℕ), 1 / (↑B ^ u k - 1))
+'lambert_noninteger_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

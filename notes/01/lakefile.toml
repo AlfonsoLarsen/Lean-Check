@@ -1,0 +1,11 @@
+name = "kepler"
+version = "2.0.0"
+defaultTargets = ["FibonacciProof"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "FibonacciProof"

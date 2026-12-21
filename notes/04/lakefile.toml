@@ -1,0 +1,26 @@
+name = "seamStar"
+version = "1.0.0"
+keywords = ["math"]
+defaultTargets = ["Star"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Kepler"
+
+[[lean_lib]]
+name = "V2"
+
+[[lean_lib]]
+name = "Seam"
+
+[[lean_lib]]
+name = "Star"

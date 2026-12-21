@@ -1,0 +1,16 @@
+1 base and conjugate
+7 mask derivative
+63 row and mask
+1 first cell
+15 corner correction
+1 asymmetric collision
+160 formal logarithmic derivative
+300 row collision, evaluation at -1
+3432 dyadic selector
+Total 3980
+Fibonacci cross-products: 77
+Residue selectors and all candidate bounds: 1008
+Lean offset selector: 427
+Independent series coefficients: 193
+Forced cancellation at w = 1759218604441600 , survives at 21w
+Final divisibility comparisons: 17920

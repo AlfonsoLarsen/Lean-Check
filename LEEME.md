@@ -1,0 +1,24 @@
+# El método de costuras · Notas I–X
+
+**Alfonso Diego Larsen** · [Índice de las demostraciones](README.md#proof-index) · [Procedencia y DOI](SOURCES.md)
+
+Cada nota tiene su propio proyecto de Lean 4, con las versiones de Lean y Mathlib fijadas. Podés descargar el ZIP de GitHub y descomprimirlo o clonar el repositorio con Git.
+
+## Verificar una nota
+
+Usá Linux o Ubuntu en WSL con [Elan](https://github.com/leanprover/elan), Git, Bash, Python 3.10 o posterior, GNU coreutils, grep y diff. Abrí una terminal en la carpeta donde está este archivo.
+
+```bash
+python3 integrity.py
+bash verify.sh 01
+```
+
+El primer comando comprueba los archivos sin conexión. El segundo descarga las dependencias necesarias y verifica la nota I. Si termina con `PASS: Note 01` y código de salida cero, se completaron los controles de esa nota. Para las filas de Fibonacci de razón racional general ejecutá `bash verify.sh 10`. Para la serie completa ejecutá `bash verify.sh all`. La ejecución se detiene ante el primer error.
+
+Cada proyecto conserva sus dependencias en su propia carpeta `.lake`. Si tenés poco espacio, empezá por una sola nota. Para reducir el uso simultáneo de memoria podés ejecutar `LEAN_NUM_THREADS=1 bash verify.sh 10`.
+
+## Qué revisar
+
+Leé las hipótesis de la declaración enlazada en el índice y las dependencias que comunica `#print axioms`. Cada proyecto conserva sus propios controles. Algunos incluyen una segunda verificación con `leanchecker`. Los ejemplos numéricos son auxiliares. Los registros incluidos sirven para comparar con tu ejecución.
+
+La nota IX distingue el criterio condicional de paridad del teorema de independencia de las filas. Las investigaciones en papel sobre la constante de Euler quedan fuera del repositorio. Al armar esta colección se verificó la integridad de las fuentes. No se ejecutó una recompilación conjunta desde cero.

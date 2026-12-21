@@ -1,0 +1,63 @@
+name = "digitalSeam"
+version = "1.0.0"
+defaultTargets = ["Seam"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+[[lean_lib]]
+name = "Blocks"
+[[lean_lib]]
+name = "Core"
+[[lean_lib]]
+name = "Coeff"
+[[lean_lib]]
+name = "Budget"
+[[lean_lib]]
+name = "Expand"
+[[lean_lib]]
+name = "Gap"
+[[lean_lib]]
+name = "DecimalIsolation"
+[[lean_lib]]
+name = "DecimalPair"
+[[lean_lib]]
+name = "SignedPair"
+[[lean_lib]]
+name = "WindowCore"
+[[lean_lib]]
+name = "Limits"
+[[lean_lib]]
+name = "Window"
+[[lean_lib]]
+name = "Isolate"
+[[lean_lib]]
+name = "Fast"
+[[lean_lib]]
+name = "Uniform"
+[[lean_lib]]
+name = "Approx"
+[[lean_lib]]
+name = "Choice"
+[[lean_lib]]
+name = "Leading"
+[[lean_lib]]
+name = "Measure"
+[[lean_lib]]
+name = "Normal"
+[[lean_lib]]
+name = "Algebra"
+[[lean_lib]]
+name = "Triple"
+[[lean_lib]]
+name = "ClearLiouville"
+[[lean_lib]]
+name = "LocalLip"
+[[lean_lib]]
+name = "Liouville"
+[[lean_lib]]
+name = "Digits"
+[[lean_lib]]
+name = "Seam"
+[[lean_lib]]
+name = "SeamDigits"

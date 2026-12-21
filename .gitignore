@@ -1,0 +1,9 @@
+.lake/
+logs/
+local-checks/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.trace
+.DS_Store

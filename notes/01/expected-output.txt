@@ -1,0 +1,13 @@
+Kepler.Moving.ventanas_moviles : Kepler.Plan.VentanasMoviles
+'Kepler.Moving.ventanas_moviles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kepler.Moving.summable_reciprocal_fibonacci (u : ℕ → ℕ) (hmono : StrictMono u) : Summable fun k => 1 / ↑(Nat.fib (u k))
+'Kepler.Moving.summable_reciprocal_fibonacci' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kepler.Moving.fibonacci_rational_limit (u : ℕ → ℕ) (hmono : StrictMono u) (hu : ∀ (i : ℕ), 0 < u i) (a b : ℕ)
+  (hab : b < a) (hb : 2 ≤ b) (hcop : a.Coprime b)
+  (hlim : Filter.Tendsto (fun k => ↑(u (k + 1)) / ↑(u k)) Filter.atTop (nhds (↑a / ↑b))) :
+  Transcendental ℚ (∑' (k : ℕ), 1 / ↑(Nat.fib (u k)))
+'Kepler.Moving.fibonacci_rational_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kepler.Moving.fibonacci_noninteger_ratio (u : ℕ → ℕ) (hmono : StrictMono u) (hu : ∀ (i : ℕ), 0 < u i) (r : ℚ)
+  (hr : 1 < r) (hn : ¬∃ z, ↑z = r) (hlim : Filter.Tendsto (fun k => ↑(u (k + 1)) / ↑(u k)) Filter.atTop (nhds ↑r)) :
+  Transcendental ℚ (∑' (k : ℕ), 1 / ↑(Nat.fib (u k)))
+'Kepler.Moving.fibonacci_noninteger_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

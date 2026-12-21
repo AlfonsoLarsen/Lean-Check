@@ -1,0 +1,13 @@
+Rows/Collision.lean:131:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+Rows/Collision.lean:131:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+Rows/Lift.lean:25:57: warning: `if_true` has been deprecated: Use `ite_true` instead
+Rows/Lift.lean:25:66: warning: `if_false` has been deprecated: Use `ite_false` instead
+Rows/Lift.lean:25:57: warning: `if_true` has been deprecated: Use `ite_true` instead
+Rows/Lift.lean:25:66: warning: `if_false` has been deprecated: Use `ite_false` instead
+Rows/Lift.lean:46:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Rows/Lift.lean:48:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Rows/Separate.lean:33:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+Rows/Separate.lean:33:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+Rows/Separate.lean:98:59: warning: This simp argument is unused:
+Rows/Series.lean:180:13: warning: Variable name `ha` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:

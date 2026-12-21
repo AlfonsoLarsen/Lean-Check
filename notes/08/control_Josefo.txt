@@ -1,0 +1,14 @@
+paso 2 U [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024] J(1/2) 0.43701170384883879921
+paso 3 U [3, 4, 6, 9, 14, 21, 31, 47, 70, 105] J(1/2) 0.52561470959268774537
+paso 4 U [4, 5, 7, 9, 12, 16, 22, 29, 39, 52] J(1/2) 0.28661049515719660950
+paso 5 U [5, 6, 8, 10, 12, 15, 19, 24, 30, 37] J(1/2) 0.41111845096681025322
+Pasos 2 a 20 hasta n=50000. OK
+Bases 2,3,10. Prefijos y operador de Euler a órdenes 0,1,2,3. OK
+10659 marcas verificadas en once posiciones, grados 1 a 4. OK
+Órbita por umbrales y diferencias, pasos 2 a 20. OK
+Denominador reducido en el paso 3 para 1 <= h <= 600. OK
+a b f anterior siguiente brecha
+6069 21776 27845 27372 28581 473
+6069 29035 35104 34769 35431 327
+20482 21776 42258 41620 42589 331
+20482 29035 49517 48992 49961 444
