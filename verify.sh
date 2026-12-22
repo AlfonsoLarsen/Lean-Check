@@ -6,14 +6,14 @@ unset PYTHONOPTIMIZE
 export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-2}"
 
 usage() {
-  echo "Usage: bash verify.sh {1..10|01..09|all}"
+  echo "Usage: bash verify.sh {1..11|01..09|all}"
 }
 if [[ $# -ne 1 ]]; then usage >&2; exit 2; fi
 case "$1" in
   -h|--help) usage; exit 0 ;;
-  all) notes=(01 02 03 04 05 06 07 08 09 10) ;;
+  all) notes=(01 02 03 04 05 06 07 08 09 10 11) ;;
   [1-9]) notes=("0$1") ;;
-  0[1-9]|10) notes=("$1") ;;
+  0[1-9]|1[01]) notes=("$1") ;;
   *) usage >&2; exit 2 ;;
 esac
 
@@ -59,7 +59,7 @@ verify_note() (
       lake env lean extras/PaperChecks.lean
       lake env lean extras/IndexChecks.lean
       ;;
-    08|09|10) bash verify.sh ;;
+    08|09|10|11) bash verify.sh ;;
   esac
   printf 'PASS: Note %s\n' "$1"
 )

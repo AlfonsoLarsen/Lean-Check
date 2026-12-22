@@ -1,0 +1,65 @@
+name = "integerPowers"
+version = "1.0.0"
+defaultTargets = ["Theorem"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+[[lean_lib]]
+name = "Blocks"
+[[lean_lib]]
+name = "Core"
+[[lean_lib]]
+name = "Digits"
+[[lean_lib]]
+name = "DecimalIsolation"
+[[lean_lib]]
+name = "DecimalPair"
+[[lean_lib]]
+name = "SignedPair"
+[[lean_lib]]
+name = "WindowCore"
+[[lean_lib]]
+name = "Choice"
+[[lean_lib]]
+name = "Gap"
+[[lean_lib]]
+name = "Bounds"
+[[lean_lib]]
+name = "Budget"
+[[lean_lib]]
+name = "Collect"
+[[lean_lib]]
+name = "Colours"
+[[lean_lib]]
+name = "Den"
+[[lean_lib]]
+name = "Expansion"
+[[lean_lib]]
+name = "Independence"
+[[lean_lib]]
+name = "Isolation"
+[[lean_lib]]
+name = "Leading"
+[[lean_lib]]
+name = "Limits"
+[[lean_lib]]
+name = "Lower"
+[[lean_lib]]
+name = "Normal"
+[[lean_lib]]
+name = "Potential"
+[[lean_lib]]
+name = "Radical"
+[[lean_lib]]
+name = "RealMeasure"
+[[lean_lib]]
+name = "Seams"
+[[lean_lib]]
+name = "Series"
+[[lean_lib]]
+name = "Setup"
+[[lean_lib]]
+name = "Theorem"
+[[lean_lib]]
+name = "Window"
