@@ -23,6 +23,7 @@ variable {σ K : Type*} [Fintype σ] [Field K]
 noncomputable def dirDeriv (d : σ → K) (F : MvPolynomial σ K) : MvPolynomial σ K :=
   ∑ i, d i • pderiv i F
 
+omit [Fintype σ] in
 /-- A monomial of a partial derivative has degree one less than some monomial of `F`. -/
 theorem degree_succ_le_of_mem_support_pderiv {F : MvPolynomial σ K} {i : σ} {m : σ →₀ ℕ}
     (hm : m ∈ (pderiv i F).support) : (m.sum fun _ e => e) + 1 ≤ F.totalDegree := by
@@ -42,14 +43,14 @@ theorem degree_succ_le_of_mem_support_dirDeriv {d : σ → K} {F : MvPolynomial 
   unfold dirDeriv at hn
   rw [coeff_sum] at hn
   obtain ⟨i, -, hi⟩ := Finset.exists_ne_zero_of_sum_ne_zero hn
-  rw [coeff_smul] at hi
+  rw [MvPolynomial.coeff_smul] at hi
   exact degree_succ_le_of_mem_support_pderiv (mem_support_iff.mpr (right_ne_zero_of_smul hi))
 
 /-- A nonzero directional derivative has strictly smaller total degree. -/
 theorem dirDeriv_totalDegree_lt {d : σ → K} {F : MvPolynomial σ K} (h : dirDeriv d F ≠ 0) :
     (dirDeriv d F).totalDegree < F.totalDegree := by
   obtain ⟨m, hm⟩ : (dirDeriv d F).support.Nonempty :=
-    Finset.nonempty_iff_ne_empty.mpr (fun he => h (support_eq_empty.mp he))
+    Finset.nonempty_of_ne_empty (fun he => h (support_eq_empty.mp he))
   have hpos : 0 < F.totalDegree := by
     have := degree_succ_le_of_mem_support_dirDeriv hm
     omega
@@ -75,23 +76,26 @@ theorem derivative_aeval_mv {R : Type*} [CommRing R] [Algebra K R]
   classical
   induction F using MvPolynomial.induction_on with
   | C a =>
-    simp [Polynomial.algebraMap_apply]
+    simp
   | add p q hp hq =>
     simp only [map_add, Polynomial.derivative_add, hp, hq, add_mul, Finset.sum_add_distrib]
   | mul_X p j hp =>
-    simp only [map_mul, aeval_X, Polynomial.derivative_mul, hp, pderiv_mul, add_mul,
-      Finset.sum_add_distrib, Finset.sum_mul]
-    congr 1
-    · apply Finset.sum_congr rfl
-      intro i _
-      ring
-    · rw [Finset.sum_eq_single j]
-      · simp [pderiv_X_self]
-      · intro i _ hij
-        simp [pderiv_X_of_ne (Ne.symm hij)]
-      · intro h
-        exact absurd (Finset.mem_univ j) h
+    have h2 : ∑ i, aeval g (pderiv i (p * X j)) * Polynomial.derivative (g i) =
+        (∑ i, aeval g (pderiv i p) * Polynomial.derivative (g i)) * g j +
+          aeval g p * Polynomial.derivative (g j) := by
+      simp only [pderiv_mul, map_add, map_mul, aeval_X, add_mul, Finset.sum_add_distrib,
+        Finset.sum_mul]
+      congr 1
+      · exact Finset.sum_congr rfl (fun i _ => by ring)
+      · rw [Finset.sum_eq_single j]
+        · rw [pderiv_X_self, map_one, mul_one]
+        · intro i _ hij
+          rw [pderiv_X_of_ne (Ne.symm hij), map_zero, mul_zero, zero_mul]
+        · intro h
+          exact absurd (Finset.mem_univ j) h
+    rw [h2, map_mul, aeval_X, Polynomial.derivative_mul, hp]
 
+omit [Fintype σ] in
 /-- Evaluating a composite at `t`. -/
 theorem eval_aeval_mv (g : σ → Polynomial ℂ) [Algebra K ℂ] (F : MvPolynomial σ K) (t : ℂ) :
     Polynomial.eval t (aeval g F) = aeval (fun i => Polynomial.eval t (g i)) F := by
@@ -125,7 +129,13 @@ theorem aeval_translate_eq [Algebra K ℂ] {d : σ → K} {F : MvPolynomial σ K
   have ht : Polynomial.eval t (aeval g F) = Polynomial.eval 0 (aeval g F) := by
     rw [hconst]
     simp
-  rw [eval_aeval_mv, eval_aeval_mv] at ht
-  simpa [g] using ht
+  have e1 : (fun i => Polynomial.eval t (g i)) = fun i => Y i + t * algebraMap K ℂ (d i) := by
+    funext i
+    simp only [g, Polynomial.eval_add, Polynomial.eval_C, Polynomial.eval_mul, Polynomial.eval_X]
+  have e0 : (fun i => Polynomial.eval 0 (g i)) = Y := by
+    funext i
+    simp [g]
+  rw [eval_aeval_mv, eval_aeval_mv, e1, e0] at ht
+  exact ht
 
 end LambertC
