@@ -64,7 +64,7 @@ theorem witness_word (S : Finset ℕ) (t : ℕ → ℕ) (c N : ℕ)
     have h2 := Nat.mul_le_mul_right N (hc n.val n.property)
     rw [show 2*(n.val+1)*N = n.val*(2*N)+2*N by ring] at h2
     unfold mark
-    omega
+    split <;> omega
   exact ⟨fun n i => ⟨_,fit n i⟩,rfl⟩
 
 theorem partial_lower (S : Finset ℕ) (s : Finset (ℕ → ℕ)) (supp : Supported S s)
@@ -95,10 +95,10 @@ theorem partial_lower (S : Finset ℕ) (s : Finset (ℕ → ℕ)) (supp : Suppor
     have h : |(a i : ℝ)| ≤ (A:ℝ) := by
       rw [ha, abs_mul, abs_of_pos hq']
       unfold A
-      rw [Nat.cast_mul, Nat.cast_mul, Nat.cast_pow, Nat.cast_pow, Nat.cast_ofNat]
+      rw [Nat.cast_mul, Nat.cast_mul, Nat.cast_pow 10, Nat.cast_pow B, Nat.cast_ofNat]
       refine mul_le_mul_of_nonneg_right ((factor_bound P p i.2 B H (hH _ i.1.property) hb).trans ?_) hq'.le
       exact mul_le_mul_of_nonneg_left
-        (pow_le_pow_right₀ (by exact_mod_cast hB) (hd _ i.1.property)) (by positivity)
+        (pow_le_pow_right₀ (show (1:ℝ) ≤ (B:ℝ) by exact_mod_cast hB) (hd _ i.1.property)) (by positivity)
     apply Nat.cast_le (α := ℝ) |>.mp
     simpa using h
   have hgap (i : Words S s c N) :
