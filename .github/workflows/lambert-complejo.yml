@@ -1,0 +1,44 @@
+name: Lambert complejo (Nota XI, borrador)
+
+on:
+  push:
+    branches: [lambert-complejo]
+    paths:
+      - 'notes/11/**'
+      - '.github/workflows/lambert-complejo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lambertc-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Nota XI
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Install Elan
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/a39a93da45933cf1244b1cda1a300b5804366a15/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch Mathlib cache
+        working-directory: notes/11
+        run: lake exe cache get
+
+      - name: Build
+        working-directory: notes/11
+        run: lake build 2>&1 | tee build.log
+
+      - name: Axioms
+        working-directory: notes/11
+        run: lake env lean Check.lean
