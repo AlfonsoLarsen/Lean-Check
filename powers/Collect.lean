@@ -75,9 +75,9 @@ private theorem classifySlot (hD : 0 < D) {x : ℝ} (hx : x^D = 10) (xp : 0 < x)
   intro hic
   have han : a = if n = 1 then 0 else 1 := by
     by_cases hn1 : n = 1
-    · rw [if_pos hn1]
+    · rw [ite_eq_left hn1]
       omega
-    rw [if_neg hn1]
+    rw [ite_eq_right hn1]
     have hg : 1 < n := by omega
     have hap : a * D = D := by
       rw [← hi, hic]
