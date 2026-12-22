@@ -8,7 +8,7 @@ The entry point is [Theorem.lean](Theorem.lean). Both statements are in the name
 | Algebraic independence of the countably infinite family over the rationals | `integer_powers_independent : AlgebraicIndependent ℚ Seam.concat` |
 | Quantitative lower bound at every nonnegative real height | `integer_powers_measure`, for `P : MvPolynomial (↥S) ℤ` |
 
-[Digits.lean](../notes/07/Digits.lean) defines `Seam.concat m` by summing the ordinary unpadded decimal words of the powers with exponent `m + 1`. Thus indices 0 and 1 denote the Champernowne and Besicovitch decimals. [Series.lean](Series.lean) proves that this series converges for every index. In the finite-set formulation, the elements of `S` are the actual positive powers and `digits n = Seam.concat (n - 1)`.
+[Digits.lean](../07/Digits.lean) defines `Seam.concat m` by summing the ordinary unpadded decimal words of the powers with exponent `m + 1`. Thus indices 0 and 1 denote the Champernowne and Besicovitch decimals. [Series.lean](Series.lean) proves that this series converges for every index. In the finite-set formulation, the elements of `S` are the actual positive powers and `digits n = Seam.concat (n - 1)`.
 
 For each fixed finite set of powers and degree bound, Lean proves the existence of a single natural number $K$ that works for every real $H \ge 0$ and every nonzero integer polynomial of that degree or lower whose coefficients have absolute value at most $10^H$. The conclusion is
 
@@ -20,13 +20,13 @@ The formal proof obtains the separation constant by compactness along a free ult
 
 ## Reproduce the checks
 
-With Elan installed, run from the repository root on branch `integer-powers`.
+With Elan installed, run from the repository root.
 
 ```sh
-bash powers/check.sh
+bash verify.sh 11
 ```
 
-The script uses the Lean toolchain and Mathlib manifest pinned by Note VII. It stages nine unchanged Note VII modules and the new sources under `powers/.lake/powers`, fetches the Mathlib cache and builds each new module. It checks the build log for warnings and unfinished proofs and runs `leanchecker` on each new module. The final two `#print axioms` commands in [Theorem.lean](Theorem.lean) report the dependencies of the two results.
+The note is a self-contained Lake project that reuses the Lean toolchain and Mathlib manifest pinned by Note VII, together with nine unchanged Note VII modules. The script fetches the Mathlib cache and builds every module in place. It checks the build log for warnings and unfinished proofs and runs `leanchecker` on each module. The final two `#print axioms` commands in [Theorem.lean](Theorem.lean) report the dependencies of the two results.
 
 ## Guide to the proof
 
