@@ -8,3 +8,8 @@ import LambertC
 #check @LambertC.aeval_translate_eq
 #print axioms LambertC.dirDeriv_eq_zero_of_minimal
 #print axioms LambertC.aeval_translate_eq
+#check @LambertC.coord_indep_iff_conjPair
+#check @LambertC.criterion_of_sufficiency
+#print LambertC.Sufficiency
+#print axioms LambertC.coord_indep_iff_conjPair
+#print axioms LambertC.criterion_of_sufficiency

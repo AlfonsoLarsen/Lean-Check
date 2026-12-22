@@ -43,8 +43,8 @@ theorem degree_succ_le_of_mem_support_dirDeriv {d : σ → K} {F : MvPolynomial 
   unfold dirDeriv at hn
   rw [coeff_sum] at hn
   obtain ⟨i, -, hi⟩ := Finset.exists_ne_zero_of_sum_ne_zero hn
-  rw [MvPolynomial.coeff_smul] at hi
-  exact degree_succ_le_of_mem_support_pderiv (mem_support_iff.mpr (right_ne_zero_of_smul hi))
+  have hi' : coeff m (pderiv i F) ≠ 0 := fun h0 => hi (by simp [h0])
+  exact degree_succ_le_of_mem_support_pderiv (mem_support_iff.mpr hi')
 
 /-- A nonzero directional derivative has strictly smaller total degree. -/
 theorem dirDeriv_totalDegree_lt {d : σ → K} {F : MvPolynomial σ K} (h : dirDeriv d F ≠ 0) :
@@ -78,7 +78,7 @@ theorem derivative_aeval_mv {R : Type*} [CommRing R] [Algebra K R]
   | C a =>
     simp
   | add p q hp hq =>
-    simp only [map_add, Polynomial.derivative_add, hp, hq, add_mul, Finset.sum_add_distrib]
+    simp only [map_add, hp, hq, add_mul, Finset.sum_add_distrib]
   | mul_X p j hp =>
     have h2 : ∑ i, aeval g (pderiv i (p * X j)) * Polynomial.derivative (g i) =
         (∑ i, aeval g (pderiv i p) * Polynomial.derivative (g i)) * g j +
