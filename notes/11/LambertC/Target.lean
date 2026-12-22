@@ -62,10 +62,10 @@ theorem indep_iff_of_mix {ι K A : Type*} [Field K] [CommRing A] [Algebra K A]
       apply MvPolynomial.algHom_ext
       rintro ⟨s, _ | _⟩
       · simp only [AlgHom.comp_apply, AlgHom.id_apply, hφf, map_add, map_mul, hψf, hψt,
-          algHom_C, algebraMap_eq, C_mul]
+          algHom_C, algebraMap_eq]
         linear_combination (C h * (X (s, true) - X (s, false))) * eI + X (s, false) * eH
       · simp only [AlgHom.comp_apply, AlgHom.id_apply, hφt, map_sub, map_mul, hψf, hψt,
-          algHom_C, algebraMap_eq, C_mul]
+          algHom_C, algebraMap_eq]
         linear_combination (-(C h * (X (s, true) - X (s, false)))) * eI + X (s, true) * eH
     exact DFunLike.congr_fun this p
   have hφψ : ∀ p, φ (ψ p) = p := by
@@ -77,7 +77,7 @@ theorem indep_iff_of_mix {ι K A : Type*} [Field K] [CommRing A] [Algebra K A]
           algHom_C, algebraMap_eq]
         linear_combination X (s, false) * eH
       · simp only [AlgHom.comp_apply, AlgHom.id_apply, hψt, map_sub, map_mul, hφf, hφt,
-          algHom_C, algebraMap_eq, C_mul]
+          algHom_C, algebraMap_eq]
         linear_combination (-2 * C h * X (s, true)) * eI + X (s, true) * eH
     exact DFunLike.congr_fun this p
   have hy : aeval y = (aeval x).comp φ := by

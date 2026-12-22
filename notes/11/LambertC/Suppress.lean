@@ -43,7 +43,7 @@ theorem degree_succ_le_of_mem_support_dirDeriv {d : σ → K} {F : MvPolynomial 
   unfold dirDeriv at hn
   rw [coeff_sum] at hn
   obtain ⟨i, -, hi⟩ := Finset.exists_ne_zero_of_sum_ne_zero hn
-  have hi' : coeff m (pderiv i F) ≠ 0 := fun h0 => hi (by simp [h0])
+  have hi' : (pderiv i F).coeff m ≠ 0 := fun h0 => hi (by simp [h0])
   exact degree_succ_le_of_mem_support_pderiv (mem_support_iff.mpr hi')
 
 /-- A nonzero directional derivative has strictly smaller total degree. -/
