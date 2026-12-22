@@ -19,5 +19,8 @@ and the exact Mathlib manifest from Note VII. Build products stay in
 * `Isolation.lean` deduces the marked pattern for arbitrary finite sets of
   positive powers from one real equality of grouped radical sums.
 
+* `Seams.lean` connects the rational continuations with the real decimal,
+  bounding the error even when the boundary positions repeat.
+
 A passing run checks the listed modules. The algebraic independence and
 height bound of Theorem 1 are still under development.

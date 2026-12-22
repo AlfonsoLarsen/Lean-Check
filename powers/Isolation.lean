@@ -23,7 +23,7 @@ def coord (hD : 0 < D) (m : ℕ) : Fin D :=
 
 private theorem coord_product (hD : 0 < D) {m : ℕ} (hm : 1 < m) (hd : m ∣ D) :
     (coord hD m).val * m = D := by
-  simp only [coord, dif_pos hm]
+  simp only [coord, dite_eq_left hm]
   exact Nat.div_mul_cancel hd
 
 private theorem coord_pos (hD : 0 < D) {m : ℕ} (hm : 1 < m) (hd : m ∣ D) :
@@ -113,7 +113,7 @@ theorem isolation {x : ℝ} (hD : 0 < D) (hx : x^D = 10)
         rw [sum_eq_single_of_mem m hm]
         · simp
         · intro n hn hne
-          exact if_neg (fun he => hne (hi hn hm he))
+          exact ite_eq_right (fun he => hne (hi hn hm he))
       have eq := congrArg (fun q : ℚ => (q:ℝ)) ((hproj (coord hD m)).trans ht)
       simpa only [wordCoord, B, Rat.cast_sum, Rat.cast_mul, Rat.cast_natCast,
         qweight_real] using eq
