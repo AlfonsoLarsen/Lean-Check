@@ -11,9 +11,9 @@ The table identifies the inputs used for this collection. Source commit IDs refe
 | V | `d76f573decddba0d873182508b0c1b8c750abdd0` | 147 | [10.5281/zenodo.25465075](https://doi.org/10.5281/zenodo.25465075) |
 | VI | `270d2ddba2740c3f9fbd21dcfba6c0b1d1e1bf82` | 137 | [10.5281/zenodo.25467356](https://doi.org/10.5281/zenodo.25467356) |
 | VII | `bb7fabb7ed9150fccccee6c0671d4d5d0e5c35ed` | 31 | [10.5281/zenodo.25489536](https://doi.org/10.5281/zenodo.25489536) |
-| VIII | `fc411bd9738d3be3e91fcf899ef9c84f3478e273` | 32 | — |
+| VIII | `fc411bd9738d3be3e91fcf899ef9c84f3478e273` | 32 |[10.5281/zenodo.25494882](https://doi.org/10.5281/zenodo.25494882) |
 | IX | `ca4e29b707cc1a6f0b41ffc784aafe036dbed9b3` | 126 | [10.5281/zenodo.25497906](https://doi.org/10.5281/zenodo.25497906) |
-| X | `b528b89135a93b418ec9c82e20289c114dd17b39` | 133 | — |
+| X | `b528b89135a93b418ec9c82e20289c114dd17b39` | 133 | [10.5281/zenodo.25500461](https://doi.org/10.5281/zenodo.25500461) |
 
 All 788 Lean file occurrences, including repeated dependencies and alternative layouts, were compared byte for byte by digest with their input ZIPs. The original archives contain 360 distinct Lean file contents across the series. The 953 entries in the ten original checksum manifests were verified before packaging. Note I records its source commit in the original README. Notes II–X include source bundles in the original archives.
 
