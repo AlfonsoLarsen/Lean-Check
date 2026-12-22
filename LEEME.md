@@ -1,4 +1,4 @@
-# El método de costuras · Notas I–X
+# El método de costuras · Notas I–XI
 
 [![Verificación de Lean](https://github.com/AlfonsoLarsen/Lean-Check/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/AlfonsoLarsen/Lean-Check/actions/workflows/verify.yml)
 
@@ -15,7 +15,7 @@ python3 integrity.py
 bash verify.sh 01
 ```
 
-El primer comando comprueba los archivos sin conexión. El segundo descarga las dependencias necesarias y verifica la nota I. Si termina con `PASS: Note 01` y código de salida cero, se completaron los controles de esa nota. Para las filas de Fibonacci de razón racional general ejecutá `bash verify.sh 10`. Para la serie completa ejecutá `bash verify.sh all`. La ejecución se detiene ante el primer error.
+El primer comando comprueba los archivos sin conexión. El segundo descarga las dependencias necesarias y verifica la nota I. Si termina con `PASS: Note 01` y código de salida cero, se completaron los controles de esa nota. Para las filas de Fibonacci de razón racional general ejecutá `bash verify.sh 10`. Para la independencia algebraica de las constantes de concatenación de todas las potencias enteras ejecutá `bash verify.sh 11`. Para la serie completa ejecutá `bash verify.sh all`. La ejecución se detiene ante el primer error.
 
 Cada proyecto conserva sus dependencias en su propia carpeta `.lake`. Si tenés poco espacio, empezá por una sola nota. Para reducir el uso simultáneo de memoria podés ejecutar `LEAN_NUM_THREADS=1 bash verify.sh 10`.
 
