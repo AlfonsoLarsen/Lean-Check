@@ -15,5 +15,9 @@ and the exact Mathlib manifest from Note VII. Build products stay in
 * `Limits.lean` treats moving boundaries of every residue class, allowing
   empty blocks, and classifies bounded slots using the Note VII ultrafilter.
 
+* `Radical.lean` proves irreducibility by Eisenstein and rational coordinate separation.
+* `Isolation.lean` deduces the marked pattern for arbitrary finite sets of
+  positive powers from one real equality of grouped radical sums.
+
 A passing run checks the listed modules. The algebraic independence and
 height bound of Theorem 1 are still under development.
