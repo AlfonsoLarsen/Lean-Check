@@ -45,9 +45,7 @@ theorem isAlgebraic_im {z : ℂ} (h : IsAlgebraic ℚ z) :
   have hc : (starRingEnd ℂ) z ∈ algebraicClosure ℚ ℂ :=
     mem_algebraicClosure_iff.mpr (isAlgebraic_conj h)
   have hI : Complex.I ∈ algebraicClosure ℚ ℂ := mem_algebraicClosure_iff.mpr isAlgebraic_I
-  have h2 : (2 : ℂ) ∈ algebraicClosure ℚ ℂ := by
-    have := natCast_mem (algebraicClosure ℚ ℂ) 2
-    simpa using this
+  have h2 : (2 : ℂ) ∈ algebraicClosure ℚ ℂ := by simp
   rw [Complex.im_eq_sub_conj]
   exact mem_algebraicClosure_iff.mp (div_mem (sub_mem hz hc) (mul_mem h2 hI))
 
@@ -123,9 +121,7 @@ theorem half_I_even_not_independent (u : ℕ → ℕ) (heven : ∀ k, Even (u k)
     ¬ AlgebraicIndependent (algebraicClosure ℚ ℂ) (coord (Complex.I / 2) u) := by
   have ha : IsAlgebraic ℚ (Complex.I / 2) := by
     apply mem_algebraicClosure_iff.mp
-    have h2 : (2 : ℂ) ∈ algebraicClosure ℚ ℂ := by
-      have := natCast_mem (algebraicClosure ℚ ℂ) 2
-      simpa using this
+    have h2 : (2 : ℂ) ∈ algebraicClosure ℚ ℂ := by simp
     exact div_mem (mem_algebraicClosure_iff.mpr isAlgebraic_I) h2
   apply not_independent_of_eventually_real ha u
   refine Eventually.of_forall (fun k => ?_)
