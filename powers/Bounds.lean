@@ -38,7 +38,8 @@ theorem cut_eq (P : DataSet) (n c N : ℕ) :
       ∑ h ∈ range (c*N+1), coeff P n h / (10:ℝ)^len (n-1) h :=
     Fin.sum_univ_eq_sum_range (fun h => coeff P n h / (10:ℝ)^len (n-1) h) _
   have hz : len (n-1) 0 = 0 := by simp [len, Digital.Blocks.width]
-  rw [hh, sum_range_succ', hz, pow_zero, div_one, add_comm] <;> rfl
+  rw [hh, sum_range_succ', hz, pow_zero, div_one, add_comm]
+  rfl
 
 theorem cut_small (P : DataSet) (n c : ℕ) (hc : 2*(n-1+1) ≤ c) :
     Small (fun N => digits n - cut P n c N) := by

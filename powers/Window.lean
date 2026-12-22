@@ -48,7 +48,7 @@ private theorem mark_limit (hD : 0 < D) (hx : x^D = 10) (xp : 0 < x)
     · subst n
       simp [coord]
     · have hn' : 1 < n := by omega
-      simp only [coord, dif_pos hn', Nat.div_mul_cancel hd, ite_eq_right hz, hx, pow_one]
+      simp only [coord, dite_eq_left hn', Nat.div_mul_cancel hd, ite_eq_right hz, hx, pow_one]
   have hc : ((n-1:ℕ):ℝ)+1 = (n:ℝ) := by exact_mod_cast Nat.sub_add_cancel hn
   simpa only [mark, shift, ← Int.natCast_add, Int.toNat_natCast, zpow_natCast, hc,
     Nat.sub_add_cancel hn] using

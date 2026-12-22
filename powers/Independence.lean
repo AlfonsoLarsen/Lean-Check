@@ -57,7 +57,8 @@ private theorem shifted_eval (P : MvPolynomial ℕ ℤ) (T : Finset ℕ)
   rw [Finset.sum_image raiseIndex_injective.injOn]
   conv_lhs => rw [P.as_sum, map_sum]
   refine Finset.sum_congr rfl fun v hv => ?_
-  rw [aeval_monomial, shifted_product T v (hT v hv), lower_raise, algebraMap_int_eq]
+  simp only [lower_raise]
+  rw [aeval_monomial, shifted_product T v (hT v hv), algebraMap_int_eq]
   rfl
 
 /-- Nonvanishing for finitely supported integer coefficient systems
