@@ -1,0 +1,151 @@
+✔ [5037/5157] Built PolySeam.Base (641ms)
+✔ [5039/5157] Built PolySeam.Rigidity (591ms)
+ℹ [5040/5157] Built PolySeam.Transfer (924ms)
+info: PolySeam/Transfer.lean:169:0: 'PolySeam.independent_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Transfer.lean:170:0: 'PolySeam.affine_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Transfer.lean:171:0: 'PolySeam.independent_of_subfamilies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Transfer.lean:172:0: 'PolySeam.independent_real_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Transfer.lean:173:0: 'PolySeam.independent_complex_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5042/5157] Built PolySeam.Determinant (942ms)
+✔ [5043/5157] Built PolySeam.GapBound (1.1s)
+ℹ [5044/5157] Built PolySeam.Calendar (1.1s)
+info: PolySeam/Calendar.lean:331:0: 'PolySeam.calendarPosition_eq_sum_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Calendar.lean:332:0: 'PolySeam.calendarPosition_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Calendar.lean:333:0: 'PolySeam.calendarPosition_two_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Calendar.lean:334:0: 'PolySeam.polynomialCalendar_two_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5046/5157] Built PolySeam.Phase (1.2s)
+✔ [5051/5157] Built PolySeam.Model (675ms)
+✔ [5053/5157] Built PolySeam.Rigid (782ms)
+ℹ [5054/5157] Built PolySeam.Potential (1.0s)
+info: PolySeam/Potential.lean:482:0: 'PolySeam.potential_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:483:0: 'PolySeam.potential_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:484:0: 'PolySeam.potential_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:485:0: 'PolySeam.potential_block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:486:0: 'PolySeam.finite_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:487:0: 'PolySeam.finite_seam_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:488:0: 'PolySeam.fdiff_poly_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:489:0: 'PolySeam.potential_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:490:0: 'PolySeam.seam_lt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Potential.lean:491:0: 'PolySeam.infinite_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5057/5157] Built PolySeam.MeasureTransfer (801ms)
+info: PolySeam/MeasureTransfer.lean:262:0: 'PolySeam.measure_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5059/5157] Built PolySeam.Force (714ms)
+info: PolySeam/Force.lean:110:0: 'PolySeam.force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5060/5157] Built PolySeam.Threshold (686ms)
+info: PolySeam/Threshold.lean:139:0: 'PolySeam.polynomialThreshold_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Threshold.lean:140:0: 'PolySeam.polynomialThreshold_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5063/5157] Built PolySeam.Scale (720ms)
+info: PolySeam/Scale.lean:123:0: 'PolySeam.margin_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Scale.lean:124:0: 'PolySeam.scale_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5065/5157] Built PolySeam.Slot (693ms)
+info: PolySeam/Slot.lean:86:0: 'PolySeam.Growth.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Slot.lean:87:0: 'PolySeam.Growth.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5067/5157] Built PolySeam.Words (634ms)
+✔ [5069/5157] Built PolySeam.EffectiveTransfer (918ms)
+ℹ [5071/5157] Built PolySeam.PolynomialGrowth (741ms)
+info: PolySeam/PolynomialGrowth.lean:120:0: 'PolySeam.calendarPosition_asymp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/PolynomialGrowth.lean:121:0: 'PolySeam.polynomialGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5072/5157] Built PolySeam.EffectiveScale (756ms)
+✔ [5073/5157] Built PolySeam.Collect (729ms)
+✔ [5076/5157] Built PolySeam.Selection (570ms)
+✔ [5079/5157] Built PolySeam.Den (620ms)
+✔ [5080/5157] Built PolySeam.Expansion (765ms)
+ℹ [5081/5157] Built PolySeam.PolynomialStream (947ms)
+info: PolySeam/PolynomialStream.lean:278:0: 'PolySeam.digitCoeff_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/PolynomialStream.lean:279:0: 'PolySeam.uniform_potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/PolynomialStream.lean:280:0: 'PolySeam.polynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/PolynomialStream.lean:281:0: 'PolySeam.polynomial_prefix_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/PolynomialStream.lean:282:0: 'PolySeam.polynomialStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5082/5157] Built PolySeam.EffectiveCalendar (1.0s)
+info: PolySeam/EffectiveCalendar.lean:278:0: 'PolySeam.polynomialGrowth_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveCalendar.lean:279:0: 'PolySeam.phase_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveCalendar.lean:280:0: 'PolySeam.phase_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveCalendar.lean:281:0: 'PolySeam.phase_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5086/5157] Built PolySeam.Window (773ms)
+✔ [5089/5157] Built PolySeam.Cluster (697ms)
+✔ [5090/5157] Built PolySeam.Bounds (682ms)
+✔ [5091/5157] Built PolySeam.StreamBound (538ms)
+ℹ [5092/5157] Built PolySeam.EffectiveSearch (1.2s)
+info: PolySeam/EffectiveSearch.lean:386:0: 'PolySeam.Effective.check_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveSearch.lean:387:0: 'PolySeam.Effective.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5094/5157] Built PolySeam.PhaseInput (531ms)
+ℹ [5099/5157] Built PolySeam.Concatenation (861ms)
+info: PolySeam/Concatenation.lean:294:0: 'PolySeam.concatTerm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Concatenation.lean:295:0: 'PolySeam.concat_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Concatenation.lean:296:0: 'PolySeam.concat_eq_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Concatenation.lean:297:0: 'PolySeam.polynomial_eventually_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Concatenation.lean:298:0: 'PolySeam.concat_affine_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Concatenation.lean:299:0: 'PolySeam.polynomial_leadingCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Concatenation.lean:300:0: 'PolySeam.concat_affine_stream_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5100/5157] Built PolySeam.CutError (698ms)
+✔ [5101/5157] Built PolySeam.Relative (797ms)
+✔ [5102/5157] Built PolySeam.BoundedCuts (796ms)
+ℹ [5105/5157] Built PolySeam.EffectiveBounds (912ms)
+info: PolySeam/EffectiveBounds.lean:303:0: 'PolySeam.effective_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5109/5157] Built PolySeam.GeometryData (592ms)
+ℹ [5110/5157] Built PolySeam.EffectiveApprox (809ms)
+info: PolySeam/EffectiveApprox.lean:238:0: 'PolySeam.PhaseInput.same_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveApprox.lean:239:0: 'PolySeam.PhaseInput.approx_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveApprox.lean:240:0: 'PolySeam.PhaseInput.aw_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveApprox.lean:241:0: 'PolySeam.PhaseInput.am_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5111/5157] Built PolySeam.EffectivePrefix (730ms)
+info: PolySeam/EffectivePrefix.lean:217:0: 'PolySeam.streamShift_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectivePrefix.lean:218:0: 'PolySeam.concat_affine_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5114/5157] Built PolySeam.Independence (695ms)
+✔ [5117/5157] Built PolySeam.GroupCuts (737ms)
+✔ [5118/5157] Built PolySeam.Uniform (846ms)
+ℹ [5119/5157] Built PolySeam.EffectiveRelative (810ms)
+info: PolySeam/EffectiveRelative.lean:142:0: 'PolySeam.Effective.effective_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5120/5157] Built PolySeam.EffectiveSolver (703ms)
+info: PolySeam/EffectiveSolver.lean:120:0: 'PolySeam.Effective.oracle_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveSolver.lean:121:0: 'PolySeam.Effective.precision_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5121/5157] Built PolySeam.EffectiveStream (827ms)
+info: PolySeam/EffectiveStream.lean:261:0: 'PolySeam.polynomialStream_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectiveStream.lean:262:0: 'PolySeam.effective_concat_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5124/5157] Built PolySeam.EffectiveGeometry (979ms)
+info: PolySeam/EffectiveGeometry.lean:287:0: 'PolySeam.Effective.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5128/5157] Built PolySeam.Theorem (683ms)
+✔ [5131/5157] Built PolySeam.EffectiveRadius (725ms)
+ℹ [5133/5157] Built PolySeam.StreamFromCoeffs (614ms)
+info: PolySeam/StreamFromCoeffs.lean:74:0: 'PolySeam.streamFromCoeffs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5134/5157] Built PolySeam.EffectiveCuts (963ms)
+✔ [5137/5157] Built PolySeam.Measure (635ms)
+ℹ [5139/5157] Built PolySeam.Examples (759ms)
+info: PolySeam/Examples.lean:221:0: 'PolySeam.CanonicalIndex.signature_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:222:0: 'PolySeam.CanonicalIndex.signature_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:223:0: 'PolySeam.canonical_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:224:0: 'PolySeam.canonical_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:225:0: 'PolySeam.integer_powers_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:226:0: 'PolySeam.figurate_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:227:0: 'PolySeam.triangular_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Examples.lean:228:0: 'PolySeam.scaled_powers_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5141/5157] Built PolySeam.Quadratics (853ms)
+info: PolySeam/Quadratics.lean:84:0: 'PolySeam.four_quadratics_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Quadratics.lean:85:0: 'PolySeam.four_quadratics_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5143/5157] Built PolySeam.EffectiveMeasure (716ms)
+info: PolySeam/EffectiveMeasure.lean:100:0: 'PolySeam.Effective.stream_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5145/5157] Built PolySeam.EffectiveFamily (724ms)
+info: PolySeam/EffectiveFamily.lean:115:0: 'PolySeam.Effective.family_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5147/5157] Built PolySeam.NoteXI (704ms)
+ℹ [5149/5157] Built PolySeam.Effective (613ms)
+info: PolySeam/Effective.lean:100:0: 'PolySeam.effectiveK_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/Effective.lean:101:0: 'PolySeam.polynomialConcat_measure_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5151/5157] Built PolySeam.EffectiveExample (634ms)
+info: PolySeam/EffectiveExample.lean:87:0: 'PolySeam.SquareTriangle.measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5153/5157] Built PolySeam.EffectivePower (587ms)
+info: PolySeam/EffectivePower.lean:85:0: 'PolySeam.Effective.Code.value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectivePower.lean:86:0: 'PolySeam.polynomialConcat_measure_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam/EffectivePower.lean:87:0: 'PolySeam.SquareTriangle.measure_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5155/5157] Built PolySeam (450ms)
+info: PolySeam.lean:13:0: 'PolySeam.polynomial_concatenations_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:14:0: 'PolySeam.polynomial_concatenations_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:15:0: 'PolySeam.polynomialConcat_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:16:0: 'PolySeam.stream_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:17:0: 'PolySeam.polynomial_concatenations_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:18:0: 'PolySeam.polynomialConcat_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:19:0: 'PolySeam.group_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:20:0: 'PolySeam.consecutive_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:21:0: 'PolySeam.NoteXI.concat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:22:0: 'PolySeam.NoteXI.integer_powers_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PolySeam.lean:23:0: 'PolySeam.NoteXI.integer_powers_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5157 jobs).

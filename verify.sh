@@ -6,14 +6,14 @@ unset PYTHONOPTIMIZE
 export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-2}"
 
 usage() {
-  echo "Usage: bash verify.sh {1..11|01..09|all}"
+  echo "Usage: bash verify.sh {1..12|01..09|all}"
 }
 if [[ $# -ne 1 ]]; then usage >&2; exit 2; fi
 case "$1" in
   -h|--help) usage; exit 0 ;;
-  all) notes=(01 02 03 04 05 06 07 08 09 10 11) ;;
+  all) notes=(01 02 03 04 05 06 07 08 09 10 11 12) ;;
   [1-9]) notes=("0$1") ;;
-  0[1-9]|1[01]) notes=("$1") ;;
+  0[1-9]|1[012]) notes=("$1") ;;
   *) usage >&2; exit 2 ;;
 esac
 
@@ -35,7 +35,7 @@ check_reports() {
 verify_note() (
   cd "notes/$1"
   printf '\n=== Note %s (%s) ===\n' "$1" "$(cat lean-toolchain)"
-  lake exe cache get
+  if [[ "$1" != 12 ]]; then lake exe cache get; fi
   case "$1" in
     01)
       mkdir -p local-checks
@@ -60,6 +60,12 @@ verify_note() (
       lake env lean extras/IndexChecks.lean
       ;;
     08|09|10|11) bash verify.sh ;;
+    12)
+      sha256sum -c SHA256SUMS
+      bash verify.sh
+      python3 check_pair.py > local-checks/python.log
+      diff -u audit/python.log local-checks/python.log
+      ;;
   esac
   printf 'PASS: Note %s\n' "$1"
 )

@@ -1,0 +1,156 @@
+theorem PolySeam.polynomialConcat_independent :
+  forall {ι : Type 0} {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (P : ι → Polynomial Rat),
+  (forall (i : ι), LT.lt (OfNat.ofNat 0) (Polynomial.natDegree (P i))) → (forall (i : ι) (n : Nat),
+    LT.lt (OfNat.ofNat 0) n → Exists
+      (fun (z : Int) => And (LT.lt (OfNat.ofNat 0) z) (Eq (Polynomial.eval (Nat.cast n) (P i)) (Int.cast z)))) →
+  Function.Injective (fun (i : ι) => Prod.mk (Polynomial.natDegree (P i)) (Polynomial.leadingCoeff (P i))) →
+  AlgebraicIndependent (Subtype (fun (x : Complex) => Membership.mem (Subalgebra.algebraicClosure Rat Complex) x))
+    (fun (i : ι) => Complex.ofReal (PolySeam.polynomialConcat b (P i)))) :=
+  _
+
+theorem PolySeam.polynomialConcat_measure :
+  forall {ι : Type 0} [inst._@.PolySeam.Measure.3674090445._hygCtx._hyg.3 : Fintype ι] {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (P : ι → Polynomial Rat),
+  (forall (i : ι), LT.lt (OfNat.ofNat 0) (Polynomial.natDegree (P i))) → (forall (i : ι) (n : Nat),
+    LT.lt (OfNat.ofNat 0) n → Exists
+      (fun (z : Int) => And (LT.lt (OfNat.ofNat 0) z) (Eq (Polynomial.eval (Nat.cast n) (P i)) (Int.cast z)))) →
+  Function.Injective (fun (i : ι) => Prod.mk (Polynomial.natDegree (P i)) (Polynomial.leadingCoeff (P i))) →
+  (forall (D : Nat),
+  Exists
+    (fun (K : Nat) =>
+    forall (R : MvPolynomial ι Int) (H : Real),
+    Ne R (OfNat.ofNat 0) → LE.le (MvPolynomial.totalDegree R) D → LE.le (OfNat.ofNat 2) H → (forall (m :
+          Finsupp ι Nat),
+      LE.le (abs (Int.cast (DFunLike.coe (AddMonoidAlgebra.coeff R) m))) H) →
+    LT.lt (HDiv.hDiv (OfNat.ofNat 1) (HPow.hPow H K))
+      (abs (DFunLike.coe (MvPolynomial.aeval (fun (i : ι) => PolySeam.polynomialConcat b (P i))) R))))) :=
+  _
+
+theorem PolySeam.polynomialConcat_measure_effective :
+  forall {ι : Type 0} [inst._@.PolySeam.Effective.4043798394._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.PolySeam.Effective.4043798394._hygCtx._hyg.6 : DecidableEq ι] {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (P : ι → Polynomial Rat),
+  (forall (i : ι), LT.lt (OfNat.ofNat 0) (Polynomial.natDegree (P i))) → (forall (i : ι) (n : Nat),
+    LT.lt (OfNat.ofNat 0) n → Exists
+      (fun (z : Int) => And (LT.lt (OfNat.ofNat 0) z) (Eq (Polynomial.eval (Nat.cast n) (P i)) (Int.cast z)))) →
+  Function.Injective (fun (i : ι) => Prod.mk (Polynomial.natDegree (P i)) (Polynomial.leadingCoeff (P i))) →
+  (forall (D : Nat) (R : MvPolynomial ι Int) (H : Real),
+  Ne R (OfNat.ofNat 0) → LE.le (MvPolynomial.totalDegree R) D → LE.le (OfNat.ofNat 2) H → (forall (m :
+        Finsupp ι Nat),
+    LE.le (abs (Int.cast (DFunLike.coe (AddMonoidAlgebra.coeff R) m))) H) →
+  LT.lt
+    (HDiv.hDiv (OfNat.ofNat 1)
+      (HPow.hPow H
+        (PolySeam.effectiveK b D (fun (i : ι) => Polynomial.natDegree (P i))
+          (fun (i : ι) => DFunLike.coe (AddMonoidAlgebra.coeff (P i))))))
+    (abs (DFunLike.coe (MvPolynomial.aeval (fun (i : ι) => PolySeam.polynomialConcat b (P i))) R)))) :=
+  _
+
+theorem PolySeam.effectiveK_pos :
+  forall {ι : Type 0} [inst._@.PolySeam.Effective.1005187792._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.PolySeam.Effective.1005187792._hygCtx._hyg.6 : DecidableEq ι] {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (P : ι → Polynomial Rat),
+  (forall (i : ι), LT.lt (OfNat.ofNat 0) (Polynomial.natDegree (P i))) → (forall (i : ι) (n : Nat),
+    LT.lt (OfNat.ofNat 0) n → Exists
+      (fun (z : Int) => And (LT.lt (OfNat.ofNat 0) z) (Eq (Polynomial.eval (Nat.cast n) (P i)) (Int.cast z)))) →
+  Function.Injective (fun (i : ι) => Prod.mk (Polynomial.natDegree (P i)) (Polynomial.leadingCoeff (P i))) →
+  (forall (D : Nat),
+  LT.lt (OfNat.ofNat 0)
+    (PolySeam.effectiveK b D (fun (i : ι) => Polynomial.natDegree (P i))
+      (fun (i : ι) => DFunLike.coe (AddMonoidAlgebra.coeff (P i)))))) :=
+  _
+
+theorem PolySeam.polynomialConcat_measure_power :
+  forall {ι : Type 0} [inst._@.PolySeam.EffectivePower.2517984187._hygCtx._hyg.3 : Fintype ι]
+    [inst._@.PolySeam.EffectivePower.2517984187._hygCtx._hyg.6 : DecidableEq ι] {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (P : ι → Polynomial Rat),
+  (forall (i : ι), LT.lt (OfNat.ofNat 0) (Polynomial.natDegree (P i))) → (forall (i : ι) (n : Nat),
+    LT.lt (OfNat.ofNat 0) n → Exists
+      (fun (z : Int) => And (LT.lt (OfNat.ofNat 0) z) (Eq (Polynomial.eval (Nat.cast n) (P i)) (Int.cast z)))) →
+  Function.Injective (fun (i : ι) => Prod.mk (Polynomial.natDegree (P i)) (Polynomial.leadingCoeff (P i))) →
+  (forall (D : Nat) (R : MvPolynomial ι Int) (H : Real),
+  Ne R (OfNat.ofNat 0) → LE.le (MvPolynomial.totalDegree R) D → LE.le (OfNat.ofNat 2) H → (forall (m :
+        Finsupp ι Nat),
+    LE.le (abs (Int.cast (DFunLike.coe (AddMonoidAlgebra.coeff R) m))) H) →
+  LT.lt
+    (HDiv.hDiv (OfNat.ofNat 1)
+      (HPow.hPow H
+        (HPow.hPow b
+          (PolySeam.Effective.Code.index
+            (PolySeam.effectiveCode b D (fun (i : ι) => Polynomial.natDegree (P i))
+              (fun (i : ι) => DFunLike.coe (AddMonoidAlgebra.coeff (P i))))))))
+    (abs (DFunLike.coe (MvPolynomial.aeval (fun (i : ι) => PolySeam.polynomialConcat b (P i))) R)))) :=
+  _
+
+theorem PolySeam.SquareTriangle.measure_power :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (D : Nat) (R : MvPolynomial Bool Int) (H : Real),
+  Ne R (OfNat.ofNat 0) → LE.le (MvPolynomial.totalDegree R) D → LE.le (OfNat.ofNat 2) H → (forall (m :
+        Finsupp Bool Nat),
+    LE.le (abs (Int.cast (DFunLike.coe (AddMonoidAlgebra.coeff R) m))) H) →
+  LT.lt
+    (HDiv.hDiv (OfNat.ofNat 1)
+      (HPow.hPow H (HPow.hPow b (PolySeam.Effective.Code.index (PolySeam.SquareTriangle.code b D)))))
+    (abs
+      (DFunLike.coe (MvPolynomial.aeval (fun (i : Bool) => PolySeam.concat (PolySeam.SquareTriangle.digits i) b))
+        R))) :=
+  _
+
+theorem PolySeam.canonical_algebraic :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → AlgebraicIndependent
+    (Subtype (fun (x : Complex) => Membership.mem (Subalgebra.algebraicClosure Rat Complex) x))
+    (fun (i : PolySeam.CanonicalIndex) => Complex.ofReal (PolySeam.concat (PolySeam.CanonicalIndex.values i) b)) :=
+  _
+
+theorem PolySeam.four_quadratics_decimal :
+  AlgebraicIndependent (Subtype (fun (x : Complex) => Membership.mem (Subalgebra.algebraicClosure Rat Complex) x))
+    (Matrix.vecCons
+      (Complex.ofReal (PolySeam.concat (fun (n : Nat) => HPow.hPow (Nat.cast n) (OfNat.ofNat 2)) (OfNat.ofNat 10)))
+      (Matrix.vecCons
+        (Complex.ofReal
+          (PolySeam.concat (fun (n : Nat) => HMul.hMul (OfNat.ofNat 4) (HPow.hPow (Nat.cast n) (OfNat.ofNat 2)))
+            (OfNat.ofNat 10)))
+        (Matrix.vecCons
+          (Complex.ofReal
+            (PolySeam.concat (fun (n : Nat) => HMul.hMul (OfNat.ofNat 10) (HPow.hPow (Nat.cast n) (OfNat.ofNat 2)))
+              (OfNat.ofNat 10)))
+          (Matrix.vecCons
+            (Complex.ofReal
+              (PolySeam.concat (fun (n : Nat) => Nat.cast (Nat.choose (HAdd.hAdd n (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+                (OfNat.ofNat 10))) Matrix.vecEmpty)))) :=
+  _
+
+theorem PolySeam.triangular_transcendental :
+  Transcendental Rat
+    (PolySeam.concat (fun (n : Nat) => Nat.cast (Nat.choose (HAdd.hAdd n (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+      (OfNat.ofNat 10)) :=
+  _
+
+theorem PolySeam.NoteXI.integer_powers_independent : AlgebraicIndependent Rat PolySeam.NoteXI.concat := _
+
+theorem PolySeam.NoteXI.integer_powers_measure (S : Finset Nat)
+  (hs : (forall (n : Nat), Membership.mem S n → LT.lt (OfNat.ofNat 0) n)) (d : Nat) :
+  Exists
+    (fun (K : Nat) =>
+    forall (H : Real),
+    LE.le (OfNat.ofNat 0) H → (forall (P : MvPolynomial (Subtype (fun (x : Nat) => Membership.mem S x)) Int),
+    Ne P (OfNat.ofNat 0) → LE.le (MvPolynomial.totalDegree P) d → (forall (v :
+          Finsupp (Subtype (fun (x : Nat) => Membership.mem S x)) Nat),
+      LE.le (abs (Int.cast (DFunLike.coe (AddMonoidAlgebra.coeff P) v))) (HPow.hPow (OfNat.ofNat 10) H)) →
+    LE.le (HPow.hPow (OfNat.ofNat 10) (Neg.neg (HMul.hMul (Nat.cast K) (HAdd.hAdd H (OfNat.ofNat 1)))))
+      (abs
+        (DFunLike.coe
+          (MvPolynomial.aeval
+            (fun (i : Subtype (fun (x : Nat) => Membership.mem S x)) => PolySeam.NoteXI.digits (Subtype.val i)))
+          P)))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 33252 declarations with no errors

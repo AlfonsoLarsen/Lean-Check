@@ -1,10 +1,16 @@
-# El método de costuras · Notas I–XI
+# El método de costuras · Notas I–XII
 
 [![Verificación de Lean](https://github.com/AlfonsoLarsen/Lean-Check/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/AlfonsoLarsen/Lean-Check/actions/workflows/verify.yml)
 
 **Alfonso Diego Larsen** · [Índice de las demostraciones](README.md#proof-index) · [Procedencia y DOI](SOURCES.md)
 
 Cada nota tiene su propio proyecto de Lean 4, con las versiones de Lean y Mathlib fijadas. Podés descargar el ZIP de GitHub y descomprimirlo o clonar el repositorio con Git.
+
+## Nota XII · Independencia algebraica conjunta de concatenaciones polinómicas en una base fija
+
+[Artículo en inglés](papers/12/Joint_Concatenations_B.pdf) · [Proyecto Lean](notes/12/) · [Descargar Lean](papers/12/PolySeam_Effective.zip?raw=true) · [Suplemento completo](papers/12/Joint_Concatenations_B.zip?raw=true)
+
+Lean 4 verifica la [independencia algebraica conjunta](notes/12/PolySeam/Theorem.lean#L50) y un [algoritmo que calcula un exponente admisible](notes/12/PolySeam/Effective.lean#L36). La mejora a $K=31$ para cuadrados y triangulares en base diez, hasta grado dos, se demuestra en el artículo con certificados enteros. Para verificar la formalización y el ejemplo calculado ejecutá `bash verify.sh 12` desde la raíz del repositorio.
 
 ## Verificar una nota
 

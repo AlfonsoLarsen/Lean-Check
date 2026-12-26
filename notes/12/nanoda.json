@@ -1,0 +1,31 @@
+{
+  "use_stdin": true,
+  "num_threads": 3,
+  "stack_size_bytes": 67108864,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "PolySeam.polynomialConcat_independent",
+    "PolySeam.polynomialConcat_measure",
+    "PolySeam.polynomialConcat_measure_effective",
+    "PolySeam.effectiveK_pos",
+    "PolySeam.polynomialConcat_measure_power",
+    "PolySeam.SquareTriangle.measure_power",
+    "PolySeam.canonical_algebraic",
+    "PolySeam.four_quadratics_decimal",
+    "PolySeam.triangular_transcendental",
+    "PolySeam.NoteXI.integer_powers_independent",
+    "PolySeam.NoteXI.integer_powers_measure"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false
+  },
+  "print_success_message": true
+}

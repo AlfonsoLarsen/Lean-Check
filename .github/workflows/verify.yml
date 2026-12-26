@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   verify:
-    name: Notes I–XI
+    name: Notes I–XII
     runs-on: ubuntu-24.04
     timeout-minutes: 360
     steps:
@@ -32,7 +32,7 @@ jobs:
           sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
-      - name: Share pinned dependencies across the eleven projects
+      - name: Share pinned dependencies across all projects
         run: |
           mkdir -p "$RUNNER_TEMP/lean-packages"
           for note in notes/[0-9][0-9]; do
@@ -42,5 +42,5 @@ jobs:
             ln -s "$RUNNER_TEMP/lean-packages" "$note/.lake/packages"
           done
 
-      - name: Build and audit all eleven notes
+      - name: Build and audit all notes
         run: bash verify.sh all

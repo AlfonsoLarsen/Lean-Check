@@ -1,0 +1,15 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Build completed successfully (5157 jobs).
+PASS standard axioms (90 declarations)
+PASS leanchecker (60 modules)
+Checked 33252 declarations with no errors
+PASS Nanoda
+{ b := 2, D := 1, r := 1, B := 240, L := 100, R := 8, J := 18 }
+start = 121742945237652385571959334978
+K = 2 ^ 121742945237652385571959335424
+{ b := 10, D := 1, r := 1, B := 240, L := 100, R := 3, J := 8 }
+start = 153231798604518713
+K = 10 ^ 153231798604518861
+{ b := 10, D := 2, r := 2, B := 97104, L := 100, R := 6, J := 703 }
+start = 100940313412157894252082795448321335655908669343325
+K = 10 ^ 100940313412157894252082795448321335655908669837746

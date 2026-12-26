@@ -22,6 +22,12 @@ for name, expected in checks.items():
 
 for path in (root / "notes").rglob("*.lean"):
     name = path.relative_to(root)
+    # The Note XII verifier writes a temporary Lean driver from the audited roots.
+    if name.as_posix() == "notes/12/local-checks/Audit.lean":
+        roots = (root / "notes/12/audit/roots.txt").read_text(encoding="utf-8").splitlines()
+        driver = "import PolySeam\n" + "".join(f"#print axioms {r}\n" for r in roots)
+        if path.read_bytes() == driver.encode("utf-8"):
+            continue
     if ".lake" not in name.parts and name.as_posix() not in checks:
         errors.append(f"Unexpected Lean file: {name}")
 if errors:
