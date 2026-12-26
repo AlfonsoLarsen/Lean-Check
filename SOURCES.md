@@ -15,7 +15,7 @@ The table identifies the inputs used for this collection. Source commit IDs refe
 | IX | `ca4e29b707cc1a6f0b41ffc784aafe036dbed9b3` | 126 | [10.5281/zenodo.25497906](https://doi.org/10.5281/zenodo.25497906) |
 | X | `b528b89135a93b418ec9c82e20289c114dd17b39` | 133 | [10.5281/zenodo.25500461](https://doi.org/10.5281/zenodo.25500461) |
 | XI | `b9af0b9652b9eccf2db31cdb77984896ea736ae9` | 29 | [10.5281/zenodo.25543169](https://doi.org/10.5281/zenodo.25543169) |
-| XII | [PolySeam_Effective.zip](papers/12/PolySeam_Effective.zip) | 61 | [Preprint](papers/12/Joint_Concatenations_B.pdf) · [Supplement](papers/12/Joint_Concatenations_B.zip) |
+| XII | [PolySeam_Effective.zip](papers/12/PolySeam_Effective.zip) | 61 | [10.5281/zenodo.25645727](https://doi.org/10.5281/zenodo.25645727) · [Version 1](https://doi.org/10.5281/zenodo.25645728) · [PDF](papers/12/Joint_Concatenations_B.pdf) · [Supplement](papers/12/Joint_Concatenations_B.zip) |
 
 For Notes I–X, all 788 Lean file occurrences, including repeated dependencies and alternative layouts, were compared byte for byte by digest with their input ZIPs. Those ten archives contain 360 distinct Lean file contents across the series. The 953 entries in the ten original checksum manifests were verified before packaging. Note I records its source commit in the original README. Notes II–X include source bundles in the original archives. Note XI was developed in this repository instead of being imported: its source commit is the verified head of the `integer-powers` branch, it has no input archive, and its twenty-nine Lean files are the twenty new modules together with nine modules reused unchanged from Note VII.
 

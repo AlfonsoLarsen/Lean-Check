@@ -2,6 +2,8 @@
 
 **Alfonso Diego Larsen** · Note XII · 25 December 2026
 
+**Zenodo** · Version 1 [10.5281/zenodo.25645728](https://doi.org/10.5281/zenodo.25645728) · All versions [10.5281/zenodo.25645727](https://doi.org/10.5281/zenodo.25645727)
+
 | File | Contents |
 | --- | --- |
 | [Paper](Joint_Concatenations_B.pdf) | The statement and proofs, including the effective exponent and the special bound for squares and triangular numbers |

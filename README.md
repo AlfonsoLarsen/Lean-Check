@@ -6,6 +6,8 @@
 
 ## Note XII · Joint algebraic independence of polynomial concatenations in a fixed base
 
+**Zenodo** · Version 1 [10.5281/zenodo.25645728](https://doi.org/10.5281/zenodo.25645728) · All versions [10.5281/zenodo.25645727](https://doi.org/10.5281/zenodo.25645727)
+
 [Read the paper](papers/12/Joint_Concatenations_B.pdf) · [Browse the Lean project](notes/12/) · [Download Lean](papers/12/PolySeam_Effective.zip?raw=true) · [Download the complete supplement](papers/12/Joint_Concatenations_B.zip?raw=true)
 
 For a fixed integer base, the concatenations are jointly algebraically independent over the algebraic numbers when the polynomials take positive integer values on all positive integers, have positive degree and have distinct pairs of degree and leading coefficient. Lean 4 verifies [joint independence](notes/12/PolySeam/Theorem.lean#L50) and [an effective height bound](notes/12/PolySeam/Effective.lean#L36). The sharper exponent $K=31$ for decimal squares and triangular numbers through degree two has a separate paper proof with integer certificates.

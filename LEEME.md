@@ -8,6 +8,8 @@ Cada nota tiene su propio proyecto de Lean 4, con las versiones de Lean y Mathli
 
 ## Nota XII · Independencia algebraica conjunta de concatenaciones polinómicas en una base fija
 
+**Zenodo** · Versión 1 [10.5281/zenodo.25645728](https://doi.org/10.5281/zenodo.25645728) · Todas las versiones [10.5281/zenodo.25645727](https://doi.org/10.5281/zenodo.25645727)
+
 [Artículo en inglés](papers/12/Joint_Concatenations_B.pdf) · [Proyecto Lean](notes/12/) · [Descargar Lean](papers/12/PolySeam_Effective.zip?raw=true) · [Suplemento completo](papers/12/Joint_Concatenations_B.zip?raw=true)
 
 Lean 4 verifica la [independencia algebraica conjunta](notes/12/PolySeam/Theorem.lean#L50) y un [algoritmo que calcula un exponente admisible](notes/12/PolySeam/Effective.lean#L36). La mejora a $K=31$ para cuadrados y triangulares en base diez, hasta grado dos, se demuestra en el artículo con certificados enteros. Para verificar la formalización y el ejemplo calculado ejecutá `bash verify.sh 12` desde la raíz del repositorio.
